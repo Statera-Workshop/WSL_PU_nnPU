@@ -20,6 +20,7 @@
 - Verdict: **fail** - F1 not above the biased PN classifier
 - test F1 (positive class): **0.0** (reference: 0.0)
 - Training loss, first 10 % -> last 10 % of steps: 0.06559 -> 0.01513
+- Re-check with 10x training steps: **fail** - test F1 (positive class) = 0.0 (reference 0.0)
 - Our setup is a small, simplified benchmark with a fixed budget and no tuning (see the docstring of the
   script in `code/`), so the cause may be our simplification rather than the method.
 
